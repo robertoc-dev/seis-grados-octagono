@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-10",
   "source": "ufc.com/rankings (ranking oficial de medios de UFC)",
   "divisions": {
     "Heavyweight": [
@@ -49,12 +49,12 @@
       "Gregory Rodrigues",
       "Anthony Hernandez",
       "Ikram Aliskerov",
+      "Roman Kopylov",
       "Abus Magomedov",
-      "Israel Adesanya",
       "Christian Leroy Duncan",
       "Bo Nickal",
-      "Roman Kopylov",
-      "Edmen Shahbazyan"
+      "Israel Adesanya",
+      "Shara Magomedov"
     ],
     "Welterweight": [
       "Islam Makhachev",
@@ -71,8 +71,8 @@
       "Leon Edwards",
       "Kamaru Usman",
       "Joaquin Buckley",
-      "Yaroslav Amosov",
-      "Jacobe Smith"
+      "Jacobe Smith",
+      "Yaroslav Amosov"
     ],
     "Lightweight": [
       "Justin Gaethje",
@@ -126,7 +126,7 @@
       "Aiemann Zahabi",
       "Bryce Mitchell",
       "Marlon Vera",
-      "Raoni Barcelos"
+      "Pavel Andrusca"
     ],
     "Flyweight": [
       "Joshua Van",
@@ -143,8 +143,8 @@
       "Sumudaerji",
       "Mitch Raposo",
       "Imanol Rodriguez",
-      "Rei Tsuruya",
-      "Charles Johnson"
+      "Jafel Filho",
+      "Rei Tsuruya"
     ],
     "Women's Strawweight": [
       "Mackenzie Dern",
@@ -157,8 +157,8 @@
       "Iasmin Lucindo",
       "Alexia Thainara",
       "Loopy Godinez",
-      "Yan Xiaonan",
       "Mizuki",
+      "Yan Xiaonan",
       "Tabatha Ricci",
       "Amanda Lemos",
       "Sam Hughes",
