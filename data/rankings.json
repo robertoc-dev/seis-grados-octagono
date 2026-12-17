@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "source": "ufc.com/rankings (ranking oficial de medios de UFC)",
   "divisions": {
     "Heavyweight": [
       "Ciryl Gane",
       "Tom Aspinall",
-      "Alexander Volkov",
       "Alex Pereira",
+      "Alexander Volkov",
       "Sergei Pavlovich",
       "Josh Hokit",
       "Rizvan Kuniev",
@@ -76,10 +76,11 @@
     ],
     "Lightweight": [
       "Justin Gaethje",
+      "Diego Lopes",
       "Ilia Topuria",
       "Arman Tsarukyan",
-      "Charles Oliveira",
       "Max Holloway",
+      "Charles Oliveira",
       "Paddy Pimblett",
       "Quillan Salkilld",
       "Tom Nolan",
@@ -89,8 +90,7 @@
       "Grant Dawson",
       "Tofiq Musayev",
       "Rafael Fiziev",
-      "Renato Moicano",
-      "Esteban Ribovics"
+      "Renato Moicano"
     ],
     "Featherweight": [
       "Alexander Volkanovski",
@@ -137,8 +137,8 @@
       "Lone'er Kavanagh",
       "Kyoji Horiguchi",
       "Amir Albazi",
-      "Asu Almabayev",
       "Brandon Moreno",
+      "Asu Almabayev",
       "Ramazan Temirov",
       "Sumudaerji",
       "Mitch Raposo",
@@ -187,13 +187,13 @@
       "Joselyne Edwards",
       "Ailin Perez",
       "Luana Santos",
+      "Michelle Montague",
       "Julianna Peña",
       "Bia Mesquita",
-      "Jacqueline Cavalcanti",
-      "Michelle Montague",
       "Yana Santos",
       "Chelsea Chandler",
       "Karol Rosa",
+      "Jacqueline Cavalcanti",
       "Alice Pereira",
       "Nora Cornolle",
       "Melissa Croden",
